@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/grafo_navegacion"
+    app:startDestination="@id/destino_inicio">
+
+    <fragment
+        android:id="@+id/destino_inicio"
+        android:name="com.example.main.FragmentoInicio"
+        android:label="Inicio"
+        tools:layout="@layout/diseno_fragmento_generico" />
+
+    <fragment
+        android:id="@+id/destino_todas_canciones"
+        android:name="com.example.main.FragmentoTodasCanciones"
+        android:label="Música"
+        tools:layout="@layout/diseno_fragmento_generico" />
+
+    <fragment
+        android:id="@+id/destino_listas"
+        android:name="com.example.main.FragmentoListas"
+        android:label="Listas"
+        tools:layout="@layout/diseno_fragmento_generico" />
+
+    <fragment
+        android:id="@+id/destino_perfil"
+        android:name="com.example.main.FragmentoPerfil"
+        android:label="Perfil"
+        tools:layout="@layout/diseno_fragmento_generico" />
+
+    <fragment
+        android:id="@+id/destino_carpetas"
+        android:name="com.example.main.FragmentoCarpetas"
+        android:label="Carpetas"
+        tools:layout="@layout/diseno_fragmento_generico" />
+
+    <fragment
+        android:id="@+id/destino_ajustes"
+        android:name="com.example.main.FragmentoAjustes"
+        android:label="Ajustes"
+        tools:layout="@layout/diseno_fragmento_generico" />
+
+</navigation>

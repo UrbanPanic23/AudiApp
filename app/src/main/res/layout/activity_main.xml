@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/contenedor_principal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:openDrawer="start">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/main_bg">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/barra_superior"
+            android:layout_width="0dp"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@drawable/redondeado_inferior"
+            android:elevation="4dp"
+            android:theme="@style/ThemeOverlay.MaterialComponents.ActionBar"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:titleTextColor="@color/neon_cyan" />
+
+        <!-- Cambiado a FrameLayout para manejo manual show/hide sin conflictos de Navigation -->
+        <FrameLayout
+            android:id="@+id/contenedor_fragmentos"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toTopOf="@id/reproductor_flotante"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/barra_superior" />
+
+        <include
+            android:id="@+id/reproductor_flotante"
+            layout="@layout/playing_float"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/navegacion_inferior"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/navegacion_inferior"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/redondeado_inferior"
+            app:itemIconTint="@color/selector_colores_lateral"
+            app:itemTextColor="@color/selector_colores_lateral"
+            app:elevation="8dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:menu="@menu/menu_navegacion_inferior" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/vista_navegacion_lateral"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:background="@color/drawer_bg"
+        android:fitsSystemWindows="true"
+        app:itemIconTint="@color/selector_colores_lateral"
+        app:itemTextColor="@color/selector_colores_lateral"
+        app:itemBackground="@drawable/selector_fondo_lateral"
+        app:headerLayout="@layout/encabezado_navegacion"
+        app:menu="@menu/menu_lateral"
+        app:shapeAppearanceOverlay="@style/EstiloLateralRedondeado" />
+
+</androidx.drawerlayout.widget.DrawerLayout>

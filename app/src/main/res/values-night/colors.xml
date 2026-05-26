@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores para Modo Oscuro -->
+    <color name="main_bg">#0B1215</color>
+    <color name="drawer_bg">#101E23</color>
+    <color name="list_item_bg">#1A1A2E</color>
+    <color name="card_stroke">#252540</color>
+
+    <color name="neon_cyan">#00F2FE</color>
+    <color name="active_item_bg">#1D3D47</color>
+    <color name="accent_secondary">#FF007A</color>
+    <color name="seekbar_accent">#00F2FE</color>
+
+    <color name="text_primary">#E3D7C3</color>
+    <color name="text_secondary">#606080</color>
+    <color name="inactive_text">#647C85</color>
+
+    <color name="player_glass_white">#1AFFFFFF</color>
+    <color name="player_text_shadow">#B3000000</color>
+</resources>

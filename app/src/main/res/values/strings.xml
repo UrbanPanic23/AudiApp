@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AudiPP</string>
+    <string name="album_cover_desc">Portada del álbum</string>
+    <string name="options_desc">Opciones</string>
+    <string name="navigation_drawer_open">Abrir cajón de navegación</string>
+    <string name="navigation_drawer_close">Cerrar cajón de navegación</string>
+</resources>

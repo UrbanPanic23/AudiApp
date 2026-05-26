@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fondo cuando el ítem está seleccionado -->
+    <item android:drawable="@color/active_item_bg" android:state_checked="true" />
+    <!-- Fondo cuando el ítem NO está seleccionado (transparente) -->
+    <item android:drawable="@android:color/transparent" />
+</selector>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores Base -->
+    <color name="main_bg">#FFFFFF</color>
+    <color name="drawer_bg">#F8F9FA</color>
+    <color name="list_item_bg">#F5F5F5</color>
+    <color name="card_stroke">#E0E0E0</color>
+
+    <!-- Identidad -->
+    <color name="neon_cyan">#00838F</color>
+    <color name="active_item_bg">#E0F7FA</color>
+    <color name="accent_secondary">#D81B60</color>
+    <color name="seekbar_accent">#00838F</color>
+
+    <!-- Texto -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="inactive_text">#9E9E9E</color>
+
+    <!-- Header -->
+    <color name="header_start">#6200EE</color>
+    <color name="header_end">#3700B3</color>
+
+    <!-- Reproductor -->
+    <color name="player_glass_white">#CCFFFFFF</color>
+    <color name="player_text_shadow">#26000000</color>
+</resources>
